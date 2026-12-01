@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.mediacenter" name="mediaCENTER" version="0.5.0.7" provider-name="b.a.">
+<addon id="plugin.video.mediacenter" name="mediaCENTER" version="0.5.0.8" provider-name="b.a.">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
     <import addon="script.mediacenter" version="0.4.7"/>
@@ -15,7 +15,7 @@
     <summary lang="en_GB">mediaCENTER: movies, shows, live TV and sports</summary>
     <description lang="en_GB">Sign in with your mediaCENTER account to watch movies, shows, live TV and sports, with Continue Watching and My List shared with your other devices.</description>
     <platform>all</platform>
-    <news>0.5.0.7: A red sleep screen: after 10 idle minutes the box shows its own sleep screen (the poster wall, the time and the date, all in reds) instead of turning the picture off, so the TV no longer shows its bright blue No signal screen. It moves through three looks, two minutes each: the tilted poster wall, one movie at a time with its picture and name, and rows of posters sliding by, using titles from Home, Movies and TV Shows. The power menu has Sleep now, and the sleep timer now ends on the sleep screen instead of turning the TV off. Any button wakes it. Also in this build: the opening shows only the large b.a. mark; while a movie or episode loads, its logo or title sits at the bottom right; the start-up picture is the b.a. mark on dark. Live TV: backup providers' feeds from the server are kept and tried after a channel's own feeds, and a feed that failed is tried last next time. Remote 0.2.9: the iPhone remote connects reliably.</news>
+    <news>0.5.0.8: the sleep screen holds still between changes (fewer posters, no tilting or drifting), because the moving one made the Pi's graphics chip hang and the box freeze. 0.5.0.7: A red sleep screen: after 10 idle minutes the box shows its own sleep screen (the poster wall, the time and the date, all in reds) instead of turning the picture off, so the TV no longer shows its bright blue No signal screen. It moves through three looks, two minutes each: a poster wall, one movie at a time with its picture and name, and rows of posters, using titles from Home, Movies and TV Shows. The power menu has Sleep now, and the sleep timer now ends on the sleep screen instead of turning the TV off. Any button wakes it. Also in this build: the opening shows only the large b.a. mark; while a movie or episode loads, its logo or title sits at the bottom right; the start-up picture is the b.a. mark on dark. Live TV: backup providers' feeds from the server are kept and tried after a channel's own feeds, and a feed that failed is tried last next time. Remote 0.2.9: the iPhone remote connects reliably.</news>
     <license>Proprietary</license>
     <website>https://watch.littlebirdtampa.com</website>
     <assets>
@@ -24,7 +24,7 @@
     </assets>
   </extension>
 </addon>
-<addon id="script.mediacenter" name="mediaCENTER" version="0.5.0.7" provider-name="b.a.">
+<addon id="script.mediacenter" name="mediaCENTER" version="0.5.0.8" provider-name="b.a.">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
