@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.mediacenter" name="mediaCENTER" version="0.5.0.8" provider-name="b.a.">
+<addon id="plugin.video.mediacenter" name="mediaCENTER" version="0.5.2.0" provider-name="b.a.">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
     <import addon="script.mediacenter" version="0.4.7"/>
@@ -15,7 +15,7 @@
     <summary lang="en_GB">mediaCENTER: movies, shows, live TV and sports</summary>
     <description lang="en_GB">Sign in with your mediaCENTER account to watch movies, shows, live TV and sports, with Continue Watching and My List shared with your other devices.</description>
     <platform>all</platform>
-    <news>0.5.0.8: the sleep screen holds still between changes (fewer posters, no tilting or drifting), because the moving one made the Pi's graphics chip hang and the box freeze. 0.5.0.7: A red sleep screen: after 10 idle minutes the box shows its own sleep screen (the poster wall, the time and the date, all in reds) instead of turning the picture off, so the TV no longer shows its bright blue No signal screen. It moves through three looks, two minutes each: a poster wall, one movie at a time with its picture and name, and rows of posters, using titles from Home, Movies and TV Shows. The power menu has Sleep now, and the sleep timer now ends on the sleep screen instead of turning the TV off. Any button wakes it. Also in this build: the opening shows only the large b.a. mark; while a movie or episode loads, its logo or title sits at the bottom right; the start-up picture is the b.a. mark on dark. Live TV: backup providers' feeds from the server are kept and tried after a channel's own feeds, and a feed that failed is tried last next time. Remote 0.2.9: the iPhone remote connects reliably.</news>
+    <news>0.5.2.0: Play sound on HomePod (Settings &gt; Audio): a film's sound plays on one or more HomePods while the picture stays on the TV, and the picture waits for them so voices match lips (HomePod timing changes how long). It and the AirPlay speaker take turns. Your plan (Settings &gt; Account) shows your plan, add-ons and prices; without Live TV the Guide and live rows are hidden. Paused or expired accounts can sign in and look around; Play asks them to request access. Velocity works the way it does on the website. When a channel's last feed or a film fails partway through, mediaCENTER says what happened and offers Retry or another version, instead of Kodi's Playback failed box. After a movie or episode closed in under 2 minutes, the box asks Something wrong with this version?, as the website does. 0.5.1.0: choosing a version works the way it does on the website. Versions in your Audio language (Settings) come first, then what plays well on this box; a version that failed here lately moves down the list and says so, but is never left out; versions other members watched properly come first among the rest. When a movie or episode is left, the box tells mediaCENTER how long it was watched, so those watches count for everyone. 0.5.0.9: the box tells mediaCENTER which source each movie, episode or channel played from, or which one failed, so the owner can see how well each source works. Nothing about playing changes. 0.5.0.8: the sleep screen holds still between changes (fewer posters, no tilting or drifting), because the moving one made the Pi's graphics chip hang and the box freeze. 0.5.0.7: A red sleep screen: after 10 idle minutes the box shows its own sleep screen (the poster wall, the time and the date, all in reds) instead of turning the picture off, so the TV no longer shows its bright blue No signal screen. It moves through three looks, two minutes each: a poster wall, one movie at a time with its picture and name, and rows of posters, using titles from Home, Movies and TV Shows. The power menu has Sleep now, and the sleep timer now ends on the sleep screen instead of turning the TV off. Any button wakes it. Also in this build: the opening shows only the large b.a. mark; while a movie or episode loads, its logo or title sits at the bottom right; the start-up picture is the b.a. mark on dark. Live TV: backup providers' feeds from the server are kept and tried after a channel's own feeds, and a feed that failed is tried last next time. Remote 0.2.9: the iPhone remote connects reliably.</news>
     <license>Proprietary</license>
     <website>https://watch.littlebirdtampa.com</website>
     <assets>
@@ -24,7 +24,7 @@
     </assets>
   </extension>
 </addon>
-<addon id="script.mediacenter" name="mediaCENTER" version="0.5.0.8" provider-name="b.a.">
+<addon id="script.mediacenter" name="mediaCENTER" version="0.5.2.0" provider-name="b.a.">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -57,7 +57,7 @@
     <news>0.2.9: the iPhone remote connects when the iPhone sends a message without an _i field (it was dropped, so buttons never worked), and lists and dictionaries are packed the way the iPhone reads them. Both ran on the owner's Pi by hand since Nov 29-30. 0.2.8: holding OK opens the hold screen while still held; iOS pad clicks no longer start an episode as OK goes down. Includes GitHub fixes bc979ac and 58dc815. 0.2.7: remote discovery refreshes and recovers after network interruptions; discovery health is supervised. 0.2.6: the iPhone's Mute works; the log says how long OK was held. 0.2.5: no longer stops at start on some boxes (Kodi calls on plain threads), and starts again by itself if it stops. 0.2.4: the iPhone keyboard types into the TV keyboard only (Search has no letters on the page now); the Siri button brings up typing; the iPhone shows what is playing, with play, pause and back or forward 10 seconds; holding OK opens more about the highlighted thing; Play/Pause on a highlighted card, with nothing playing, opens its hold sheet (full name and description). 0.2.3: one press of the TV button opens mediaCENTER's menu; two quick presses open the Guide.</news>
   </extension>
 </addon>
-<addon id="skin.mediacenter" version="0.4.7" name="mediaCENTER" provider-name="b.a.">
+<addon id="skin.mediacenter" version="0.4.8" name="mediaCENTER" provider-name="b.a.">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="plugin.video.mediacenter" version="0.4.4"/>
